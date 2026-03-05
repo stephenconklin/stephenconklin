@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on
+    + Targeted NASA HLS 2.0 per-pixel timeseries vegetation index phenology 
+    + Species-specific vegetation identification using NDVI, LiDAR, TorchGEO and GeoAI
 <!--
 **stephenconklin/stephenconklin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
