@@ -1,5 +1,6 @@
 ## Hi there 👋
 - 🔭 I’m currently working on
+    + Streamlining researcher app & dashboard deployment for Jetstream2 instances
     + Targeted NASA HLS 2.0 per-pixel timeseries vegetation index phenology 
     + Species-specific vegetation identification using NDVI, LiDAR, TorchGEO and GeoAI
 <!--
